@@ -11,6 +11,8 @@ import { CategoriesComponent } from './back-office/categories/categories.compone
 import { ReportsComponent } from './back-office/reports/reports.component';
 import { SettingsComponent } from './back-office/settings/settings.component';
 import { MainLayoutComponent } from './front-office/main-layout/main-layout.component';
+import { RulesComponent } from './back-office/rules/rules.component';
+import { CommissionsComponent } from './back-office/commissions/commissions.component';
 
 import { authGuard } from './core/guards/auth.guard';
 import { roleGuard } from './core/guards/role.guard';
@@ -65,6 +67,8 @@ export const routes: Routes = [
       { path: 'categories', component: CategoriesComponent },
       { path: 'reports', component: ReportsComponent },
       { path: 'settings', component: SettingsComponent },
+      { path: 'rules', component: RulesComponent },
+      { path: 'commissions', component: CommissionsComponent },
     ]
   }
 ];

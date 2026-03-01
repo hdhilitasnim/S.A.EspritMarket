@@ -15,6 +15,8 @@ export class AdminLayoutComponent {
     { icon: 'fas fa-shopping-bag', label: 'Products', path: '/admin/products' },
     { icon: 'fas fa-store', label: 'Stores', path: '/admin/stores' },
     { icon: 'fas fa-users', label: 'Users', path: '/admin/users' },
+    { icon: 'fas fa-gavel', label: 'Rules', path: '/admin/rules' },
+    { icon: 'fas fa-hand-holding-usd', label: 'Commissions', path: '/admin/commissions' },
     { icon: 'fas fa-tags', label: 'Categories', path: '/admin/categories' },
     { icon: 'fas fa-chart-bar', label: 'Reports', path: '/admin/reports' },
     { icon: 'fas fa-cog', label: 'Settings', path: '/admin/settings' }
